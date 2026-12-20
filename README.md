@@ -92,8 +92,8 @@ The training wrapper starts from the original backend settings (AdamW, 200 epoch
 
 
 ```bash
-python predict.py --weights weights/MDANet-ablation-original.pt --source demo/sonar.MP4 --device 0
-python track.py --weights weights/MDANet-ablation-original.pt --source demo/sonar.MP4 --device 0 --tracker botsort.yaml
+python predict.py --weights weights/Sonar.pt --source demo/sonar.MP4 --device 0
+python track.py --weights weights/Sonar.pt --source demo/sonar.MP4 --device 0 --tracker botsort.yaml
 ```
 
 
