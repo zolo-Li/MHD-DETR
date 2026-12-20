@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>004785.jpg</filename>
+	<path>J:\paper\sonar\model\RTDETR-main\datasets\sonar\MOG2\images\004785.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1920</width>
+		<height>1080</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Fish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>190</xmin>
+			<ymin>550</ymin>
+			<xmax>231</xmax>
+			<ymax>612</ymax>
+		</bndbox>
+	</object>
+</annotation>

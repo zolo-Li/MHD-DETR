@@ -1,0 +1,16 @@
+{
+  "file": "weights/MDANet-ablation-original.pt",
+  "sha256": "3654db9370d837fbd50559b447cb3a3767430ebe88dc7a04ad3497166e167f1b",
+  "serialized_config_paths": [
+    "RTDETR-20240427/datayaml/sonar.yaml",
+    "RTDETR-20240427/ultralytics/cfg/models/rt-detr/rtdetr-rmt.yaml"
+  ],
+  "architecture_references": {
+    "MDANet/RMT": true,
+    "HiLo-AIFI": false,
+    "DRFD": false,
+    "AIFI": true,
+    "RTDETRDecoder": true
+  },
+  "note": "Static GLOBAL references only; no weights loaded or numerical inference performed."
+}

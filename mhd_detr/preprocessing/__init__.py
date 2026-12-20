@@ -1,0 +1,1 @@
+"""Sonar video background suppression."""
